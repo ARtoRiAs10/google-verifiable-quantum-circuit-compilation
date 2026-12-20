@@ -1,0 +1,35 @@
+name: validate
+on:
+  push:
+  pull_request:
+jobs:
+  syntax-and-secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check Python syntax
+        run: |
+          python - <<'PY'
+          import pathlib, py_compile
+          for p in pathlib.Path('.').rglob('*.py'):
+              if '.git' in p.parts: continue
+              py_compile.compile(str(p), doraise=True)
+          PY
+      - name: Scan for committed secrets
+        run: |
+          python - <<'PY'
+          import pathlib, re, sys
+          pats=[re.compile(r'gh[pousr]_[A-Za-z0-9_]{20,}'), re.compile(r'BEGIN [A-Z ]*PRIVATE KEY'), re.compile(r'KAGGLE_API_TOKEN\s*=\s*[\"\'][^\"\']{8,}')]
+          bad=[]
+          for p in pathlib.Path('.').rglob('*'):
+              if not p.is_file() or '.git' in p.parts: continue
+              try: t=p.read_text(errors='ignore')
+              except Exception: continue
+              if any(x.search(t) for x in pats): bad.append(str(p))
+          if bad:
+              print('Possible secrets:', bad); sys.exit(1)
+          print('secret scan clean')
+          PY

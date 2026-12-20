@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or analysis, please cite the repository and credited sources."
+authors:
+  - family-names: "Kumar"
+    given-names: "Gaurav"
+    email: "gauravkum2002@gmail.com"
+    alias: "ARtoRiAs10"
+title: "Google Quantum AI — Verifiable Quantum Circuit Compilation"
+version: "1.0.0"
+license: "Apache-2.0"
