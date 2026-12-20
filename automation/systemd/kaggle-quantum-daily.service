@@ -1,0 +1,9 @@
+[Unit]
+Description=Kaggle quantum daily frontier update and submission
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/ubuntu/main_GA/kaggle
+ExecStart=/bin/bash -lc 'source "$HOME/.kaggle/env" && /home/ubuntu/main_GA/kaggle/.venv/bin/python /home/ubuntu/main_GA/kaggle/automation/quantum_daily_pipeline.py >> /home/ubuntu/main_GA/kaggle/automation/logs/cron.log 2>&1'

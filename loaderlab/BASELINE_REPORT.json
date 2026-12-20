@@ -1,0 +1,59 @@
+{
+  "table": {
+    "rows": 1219,
+    "outputs": 75,
+    "batches_J5": 15,
+    "R": 9,
+    "B": 127,
+    "A_expected": 1219,
+    "word_min": 0,
+    "word_max": 127,
+    "word_unique": 128,
+    "bit6_eq_bit5_frac": 0.7506152584085316,
+    "sha256": "1c5364527d422b65eb8f27e00b7be2fdb1f258fb432b0a6333e5052a39a54294"
+  },
+  "official_metrics_words": {
+    "error_1": 0.019999999970001313,
+    "error_2": 0.019999999969999967,
+    "Lambda": 282.4322311394326,
+    "E_SOS": -22144.18824800004,
+    "E_gap": 3.914898000039102,
+    "lambda_eff": 46.86214172781673,
+    "gap_in_domain": 1.0,
+    "brot": 7
+  },
+  "public_slot0_anatomy": {
+    "path": "/tmp/qcc_newout/cur_extract/dfthcsos/angle_k_0.kmb",
+    "num_qubits": 128,
+    "parsed_gates": 48121,
+    "static_toffoli_like": 244,
+    "static_t_like": 0,
+    "instructions": 48121,
+    "reaction_depth": 109,
+    "gate_histogram": {
+      "CX": 37406,
+      "CZ": 6829,
+      "Z": 3482,
+      "CCX": 244,
+      "HMR": 147,
+      "X": 13
+    },
+    "registers": {
+      "selection": 11,
+      "word_0": 7,
+      "word_1": 7,
+      "word_2": 7,
+      "word_3": 7,
+      "word_4": 7
+    },
+    "qubits_touched": 128
+  },
+  "thembones_price_slot0_only": {
+    "0": {
+      "toffoli": 269,
+      "builder": "thembones",
+      "seed": 0
+    },
+    "per_pass": 269
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "baseline": {
+    "error_1": 3.395813214771605e-15,
+    "error_2": 0.010019100837154522,
+    "Lambda": 37.85197743687256,
+    "E_SOS": -117.41250960630958,
+    "E_gap": 0.80699400630958,
+    "lambda_eff": 7.774406634002601,
+    "gap_in_domain": true,
+    "R": 15,
+    "B": 20,
+    "C": 20,
+    "N": 20,
+    "passes_error_2": true,
+    "score": 7.774406634002601
+  },
+  "rows": [
+    {
+      "tree": "path",
+      "brot": 12,
+      "rounding": "floor",
+      "proxy": 7.7371902905464385,
+      "error_2_mHa": 16.365111057764413,
+      "lambda_eff": 7.7371902905464385
+    },
+    {
+      "tree": "path",
+      "brot": 14,
+      "rounding": "floor",
+      "proxy": 7.761346776305812,
+      "error_2_mHa": 10.570145404180753,
+      "lambda_eff": 7.761346776305812
+    },
+    {
+      "tree": "path",
+      "brot": 14,
+      "rounding": "nearest",
+      "proxy": 7.768127570920377,
+      "error_2_mHa": 10.144347968913257,
+      "lambda_eff": 7.768127570920377
+    },
+    {
+      "tree": "path",
+      "brot": 16,
+      "rounding": "floor",
+      "proxy": 7.769320206282542,
+      "error_2_mHa": 10.065915481131572,
+      "lambda_eff": 7.769320206282542
+    },
+    {
+      "tree": "log_depth",
+      "brot": 14,
+      "rounding": "nearest",
+      "proxy": 7.7719138288462,
+      "error_2_mHa": 10.08768880031094,
+      "lambda_eff": 7.7719138288462
+    },
+    {
+      "tree": "log_depth",
+      "brot": 16,
+      "rounding": "nearest",
+      "proxy": 7.774184280902026,
+      "error_2_mHa": 10.022173256967122,
+      "lambda_eff": 7.774184280902026
+    },
+    {
+      "tree": "path",
+      "brot": 16,
+      "rounding": "nearest",
+      "proxy": 7.775301985177001,
+      "error_2_mHa": 10.024357409404407,
+      "lambda_eff": 7.775301985177001
+    },
+    {
+      "tree": "log_depth",
+      "brot": 16,
+      "rounding": "floor",
+      "proxy": 7.778692888862443,
+      "error_2_mHa": 10.077737845809077,
+      "lambda_eff": 7.778692888862443
+    },
+    {
+      "tree": "log_depth",
+      "brot": 12,
+      "rounding": "nearest",
+      "proxy": 7.788953617783037,
+      "error_2_mHa": 10.90195731159728,
+      "lambda_eff": 7.788953617783037
+    },
+    {
+      "tree": "log_depth",
+      "brot": 14,
+      "rounding": "floor",
+      "proxy": 7.7982508689178385,
+      "error_2_mHa": 10.784503385014675,
+      "lambda_eff": 7.7982508689178385
+    },
+    {
+      "tree": "path",
+      "brot": 12,
+      "rounding": "nearest",
+      "proxy": 7.803567536597351,
+      "error_2_mHa": 11.858804558248028,
+      "lambda_eff": 7.803567536597351
+    },
+    {
+      "tree": "log_depth",
+      "brot": 12,
+      "rounding": "floor",
+      "proxy": 7.900833664733705,
+      "error_2_mHa": 18.97400222905424,
+      "lambda_eff": 7.900833664733705
+    }
+  ],
+  "built": {
+    "system": "Fe2S2-20o30e",
+    "factorization": "/home/ubuntu/main_GA/kaggle/google-verifiable-quantum-circuit-compilation/starter_kit/baselines/Fe2S2-20o30e_15_20_20_ep50000_seed0.npz",
+    "tree": "path",
+    "brot": 12,
+    "batch_size": 5,
+    "rounding": "floor",
+    "num_vectors": 320,
+    "num_angles": 19,
+    "circuits": [
+      "angle_k_0.kmx",
+      "angle_k_1.kmx",
+      "angle_k_2.kmx",
+      "angle_k_3.kmx"
+    ],
+    "costs": [
+      {
+        "k": 0,
+        "num_qubits": 77,
+        "max_magic": 318,
+        "reaction_depth": 8,
+        "num_instructions": 11072
+      },
+      {
+        "k": 1,
+        "num_qubits": 77,
+        "max_magic": 318,
+        "reaction_depth": 8,
+        "num_instructions": 10985
+      },
+      {
+        "k": 2,
+        "num_qubits": 77,
+        "max_magic": 318,
+        "reaction_depth": 8,
+        "num_instructions": 10986
+      },
+      {
+        "k": 3,
+        "num_qubits": 77,
+        "max_magic": 318,
+        "reaction_depth": 8,
+        "num_instructions": 11153
+      }
+    ],
+    "resources": {
+      "brot": 12,
+      "keep_bits": 10,
+      "angles_toffoli_per_pass": 1272.0,
+      "angles_toffoli": 2544.0,
+      "angles_qubits": 77,
+      "angles_selection_qubits": 9,
+      "angles_persistent_qubits": 60,
+      "angles_temporary_qubits": 8,
+      "outer_state_prep_toffoli": 283,
+      "inner_state_prep_toffoli": 1263,
+      "givens_rotations_toffoli": 874,
+      "outer_state_prep_persistent_qubits": 40,
+      "outer_state_prep_temporary_qubits": 90,
+      "outer_state_prep_qubits": 130,
+      "inner_state_prep_persistent_qubits": 39,
+      "inner_state_prep_temporary_qubits": 125,
+      "inner_state_prep_qubits": 164,
+      "heuristic_persistent_qubits": 79,
+      "heuristic_temporary_qubits": 125,
+      "heuristic_toffoli": 2420,
+      "heuristic_qubits": 204,
+      "persistent_qubits": 139,
+      "temporary_qubits": 125,
+      "toffoli": 4964.0,
+      "qubits": 264,
+      "angles_within_cap": true
+    },
+    "metrics": {
+      "error_1": 0.002753325729058143,
+      "error_2": 0.016365111057764413,
+      "Lambda": 37.84435111034157,
+      "E_SOS": -117.4048832797786,
+      "E_gap": 0.799367679778598,
+      "lambda_eff": 7.7371902905464385,
+      "gap_in_domain": true
+    },
+    "score": 10139556.926999945,
+    "directory": "/home/ubuntu/main_GA/kaggle/google-verifiable-quantum-circuit-compilation/runs/Fe2S2-20o30e"
+  }
+}

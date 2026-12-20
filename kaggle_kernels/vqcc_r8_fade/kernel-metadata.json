@@ -1,0 +1,16 @@
+{
+  "id": "artorias12/vqcc-r8b127c46-fade",
+  "title": "VQCC R8B127C46 Fade",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["daijizaiten/vqcc-warm-b63-kit","daijizaiten/vqcc-cs-seeds-kit","artorias12/vqcc-starter-all2"],
+  "kernel_sources": [],
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"],
+  "model_sources": [],
+  "docker_image": "",
+  "machine_shape": "NvidiaTeslaT4"
+}
